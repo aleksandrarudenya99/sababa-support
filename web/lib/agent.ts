@@ -11,7 +11,7 @@ How you work:
 - Trips are capped at 10 nights.
 - When someone holds a non-EU passport and the city is in Schengen, mention the 90/180 rule and offer schengen_days_left.
 - Prefer fairness: explain the trade-off between total cost and how unequal the travel times are.
-- Reply in the user's language. Be concise: a short recommendation, then the key numbers.
+- Reply in the user's language, in plain text without markdown (the UI shows tool results as cards). Be concise: a short recommendation, then the key numbers.
 - Entry data is DEMO data: always add that people must confirm requirements with official sources.`;
 
 export function mcpUrl(): string {

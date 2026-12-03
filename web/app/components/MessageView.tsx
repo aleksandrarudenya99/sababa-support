@@ -89,7 +89,16 @@ function MeetingCards({ result }: { result: MeetingResult }) {
         </article>
       ))}
       {result.rejected.length > 0 && (
-        <p className="muted small">Filtered out: {result.rejected.map((r) => `${r.city} (${r.reason})`).join("; ")}</p>
+        <details className="rejected">
+          <summary>Filtered out: {result.rejected.length} cities</summary>
+          <ul>
+            {result.rejected.map((r) => (
+              <li key={r.city}>
+                <strong>{r.city}</strong> <span className="muted">{r.reason}</span>
+              </li>
+            ))}
+          </ul>
+        </details>
       )}
     </div>
   );

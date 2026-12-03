@@ -8,6 +8,18 @@ The core is a **Kotlin MCP server**, so any MCP client can use it: the bundled N
 
 ![CI](https://github.com/aleksandrarudenya99/sababa-support/actions/workflows/ci.yml/badge.svg)
 
+## Screenshots
+
+| Planner (desktop) | Mobile |
+|---|---|
+| ![Meeting points for a 4-person team](docs/screenshots/02-plan-desktop.png) | ![Mobile layout](docs/screenshots/03-plan-mobile.png) |
+
+| Start screen | Policy retrieved by LangChain RAG |
+|---|---|
+| ![Start screen with example prompts](docs/screenshots/01-start.png) | ![Policy chunks with source, section and score](docs/screenshots/04-policy-rag.png) |
+
+<sub>Real UI from `web/`. The chat stream is a recorded response: city numbers come from the core's formulas (`MockFlightQuoteProvider` + `MeetingPointFinder`), and the summary text stands in for the LLM.</sub>
+
 ## What it shows
 
 | Piece | Tech | Where |
