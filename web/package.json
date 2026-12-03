@@ -1,0 +1,36 @@
+{
+  "name": "sababa-core-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@ai-sdk/mcp": "^2.0.109",
+    "@ai-sdk/openai": "^4.0.128",
+    "@ai-sdk/react": "^4.0.193",
+    "@aws-sdk/client-secrets-manager": "^3.1184.0",
+    "@langchain/classic": "^1.0.63",
+    "@langchain/core": "^1.5.1",
+    "@langchain/openai": "^1.8.6",
+    "@langchain/textsplitters": "^1.0.2",
+    "ai": "^7.0.188",
+    "langchain": "^1.6.9",
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

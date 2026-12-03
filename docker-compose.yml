@@ -1,0 +1,18 @@
+services:
+  core-mcp:
+    build: ./core-mcp
+    ports: ["8081:8081"]
+
+  web:
+    build: ./web
+    ports: ["3000:3000"]
+    depends_on: [core-mcp]
+    environment:
+      SABABA_MCP_URL: http://core-mcp:8081/sse
+      SABABA_SECRET_ID: ${SABABA_SECRET_ID:-sababa/core/dev}
+      AWS_REGION: ${AWS_REGION:-eu-central-1}
+      AWS_PROFILE: ${AWS_PROFILE:-default}
+    # Read-only AWS config so the SDK can resolve SSO/profile credentials.
+    # No API keys are passed to the container.
+    volumes:
+      - ~/.aws:/home/node/.aws:ro
